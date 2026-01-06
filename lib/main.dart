@@ -2,7 +2,7 @@ import 'package:ecogrow/page/LoginPage.dart';
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(MaterialApp( home: Loginpage(),));
+  runApp(MaterialApp( home: LoginPage(),));
 }
 
 class MyApp extends StatelessWidget {
